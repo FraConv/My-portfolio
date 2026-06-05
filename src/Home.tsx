@@ -1,10 +1,12 @@
 import './App.css'
+import NavBar from './assets/Components/NavBar'
 function Home() {
 
 
   return (
     <>
-      <h1 className='text-9xl text-blue-100'>ciao</h1>
+    <NavBar></NavBar>
+
     </>
   )
 }
