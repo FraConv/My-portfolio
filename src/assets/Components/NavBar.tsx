@@ -9,11 +9,11 @@ export default function NavBar() {
         <>
             <header className="flex justify-between m-5">
 
-                <button className=" w-10 h-10 rounded-full">
+                <button className=" w-10 h-10 rounded-full md:w-[3.5rem]">
                     <img src="logo/Logo.svg" alt="Logo del sito" />
                 </button>
 
-                <div className="md:w-[28rem] w-28 h-10 bg-[#AEC8C9] rounded-tl-[20rem] rounded-br-[20rem] flex items-center gap-5 justify-center px-7">
+                <div className="md:w-[30rem] md:h-[3.5rem] w-28 h-10 bg-[#AEC8C9] rounded-tl-[20rem] rounded-br-[20rem] flex items-center gap-5 justify-center px-7">
 
                     <button onClick={()=> setIsActive(prev => !prev)} className="w-7 h-9 flex flex-col justify-center gap-[3px] md:hidden">
                         <div className="w-full h-[5px] bg-black rounded-t-full"></div>
@@ -22,7 +22,7 @@ export default function NavBar() {
                     </button>
 
                     <div className="hidden md:block">
-                        <ul className="flex flex-col md:flex-row gap-5">
+                        <ul className="flex flex-col md:flex-row gap-5 md:text-[18px]">
                             <li className="font-semibold"><a href="#home">Home</a></li>
                             <li className="font-semibold"><a href="#about">About</a></li>
                             <li className="font-semibold"><a href="#skills">Skills</a></li>
@@ -33,7 +33,7 @@ export default function NavBar() {
 
                 </div>
 
-                <div onClick={()=> setChangeLang(prev => !prev)} className="w-10 h-10 rounded-full bg-[#AEC8C9] flex justify-center px-1.5">
+                <div onClick={()=> setChangeLang(prev => !prev)} className="w-10 h-10 rounded-full bg-[#AEC8C9] flex justify-center px-1.5 md:w-[3.5rem] md:h-[3.5rem] md:px-2.5">
                     <img src={`${changeLang === false ? "flags/Flag-italy.svg" : "flags/Flag_of_the_United_Kingdom_(3-5).svg"}`} alt="Logo del sito" />
                 </div>
 
